@@ -6,10 +6,8 @@ Pytml is a lightweight (~15KB) JavaScript library that lets you run Python code 
 
 - [Getting Started](Getting-Started)
 - [Usage Guide](Usage-Guide)
-- [API Reference](API-Reference)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
-- [Roadmap](Roadmap)
 
 ## What is Pytml?
 
